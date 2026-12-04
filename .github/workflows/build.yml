@@ -21,7 +21,7 @@ jobs:
             - name: Setup Zig
               uses: mlugg/setup-zig@v2
               with:
-                  version: 0.17.0
+                  version: 0.17.1
                   cache-key: test-${{ matrix.optimize }}
 
             - name: Test project (${{ matrix.optimize }})
